@@ -1,0 +1,6 @@
+.venv
+out
+out.old
+cl
+.DS_Store
+data
